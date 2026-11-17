@@ -21,6 +21,11 @@ input "type:keyboard" {
     xkb_options "caps:escape, compose:ralt"
 }
 
+input "type:pointer" {
+    accel_profile "flat"
+    pointer_accel 0.1
+}
+
 #input "type:touchpad" {
 #    events disabled
 #}

@@ -9,7 +9,8 @@
     extraGroups = [ "networkmanager" "wheel" "dialout" ];
     packages = with pkgs; [
       ansible
-      #bambu-studio # TODO: Add maker user packages
+      ansible-lint
+      bambu-studio # TODO: Add maker user packages
       blender
       btop
       discord
@@ -21,6 +22,8 @@
       gcc
       gh
       gimp
+      go
+      gopls
       gnucash
       helix
       inkscape
@@ -37,9 +40,13 @@
       libreoffice
       mesa-demos
       mosh
+      nmap
+      openbao
       opencode
+      prusa-slicer
       unstable.pi-coding-agent
       qpwgraph
+      remmina
       signal-desktop
       slack
       sshfs
@@ -47,8 +54,8 @@
       speedcrunch
       tiled
       trilium-desktop
-      vault
       vlc
+      woodpecker-cli
       yt-dlp
       wireshark
     ];
