@@ -62,12 +62,8 @@
       services.logind.settings.Login.HandleLidSwitch = "suspend-then-hibernate";
 
       systemd.sleep.settings.Sleep = {
-        HibernateDelaySec = "14400s";
+        HibernateDelaySec = "21600s"; # 6 hours
       };
-
-      #systemd.sleep.extraConfig = ''
-      #HibernateDelaySec=14400s
-      #'';
 
       # This option defines the first version of NixOS you have installed on this particular machine,
       # and is used to maintain compatibility with application data (e.g. databases) created on older NixOS versions.
