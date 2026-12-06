@@ -1,3 +1,4 @@
+{ pkgs, lib, ... }:
 {
     imports = [
         #./modules
@@ -17,5 +18,13 @@
     ];
 
     networking.hostName = "phoenix"; # Define your hostname.
+    networking.firewall.allowedTCPPorts = [ 3389 ]; # RDP
+
+    # Pin the LTS kernel; the shared laptop config uses linuxPackages_latest,
+    # and boot.kernelPackages is a "pkg" option (unique), so it needs mkForce.
+    boot.kernelPackages = lib.mkForce pkgs.linuxPackages_6_18;
+
+    programs.mosh.enable = true;
+
     wilnil.system.primaryDrive = "/dev/sda";
 }
