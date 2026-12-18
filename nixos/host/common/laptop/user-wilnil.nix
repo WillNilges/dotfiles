@@ -41,6 +41,7 @@
       libreoffice
       mesa-demos
       mosh
+      nextcloud-client
       nmap
       openbao
       opencode
@@ -50,6 +51,7 @@
       remmina
       signal-desktop
       slack
+      snowemu
       sshfs
       terraform
       speedcrunch
