@@ -16,8 +16,9 @@
       discord
       direnv
       chirp
+      #chromium # Fuck chromium and its domineering-ass defaults
       easyeffects
-      # element-desktop
+      element-desktop
       freecad
       gcc
       gh
@@ -45,6 +46,7 @@
       nmap
       openbao
       opencode
+      openssl
       prusa-slicer
       unstable.pi-coding-agent
       qpwgraph
