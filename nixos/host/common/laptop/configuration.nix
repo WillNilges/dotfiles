@@ -14,8 +14,9 @@
       boot.loader.systemd-boot.configurationLimit=5;
 
       # Use latest kernel.
-      boot.kernelPackages = pkgs.linuxPackages_latest;
+      #boot.kernelPackages = pkgs.linuxPackages_latest;
       # boot.kernelPackages = pkgs.linuxPackages_6_18; # Downgrading kernel to address issues with nvidia and vbox
+      # Kernel is now defined by including specific module
 
       # To make vbox work
       boot.kernelParams = [ "kvm.enable_virt_at_load=0" ];
@@ -61,12 +62,8 @@
       services.logind.settings.Login.HandleLidSwitch = "suspend-then-hibernate";
 
       systemd.sleep.settings.Sleep = {
-        HibernateDelaySec = "14400s";
+        HibernateDelaySec = "21600s"; # 6 hours
       };
-
-      #systemd.sleep.extraConfig = ''
-      #HibernateDelaySec=14400s
-      #'';
 
       # This option defines the first version of NixOS you have installed on this particular machine,
       # and is used to maintain compatibility with application data (e.g. databases) created on older NixOS versions.

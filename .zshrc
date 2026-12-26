@@ -43,7 +43,7 @@ alias activate="source .venv/bin/activate"
 # Kube convenience
 alias o="oc"
 alias k="kubectl"
-alias pik="kubectl --kubeconfig=$HOME/.kube/central.kubeconfig"
+#alias pik="kubectl --kubeconfig=$HOME/.kube/central.kubeconfig"
 
 alias p="podman"
 
@@ -132,16 +132,6 @@ cfg_del() {
 
     sed -i "/$input_key=.*/d" $input_file
 }
-
-# MeshDB beta env
-#export KUBECONFIG=~/.kube/config-dev3
-#alias prod1="KUBECONFIG=~/.kube/config-prod1 kubectl"
-#alias prod2="KUBECONFIG=~/.kube/config-prod2 kubectl"
-#alias dev3="KUBECONFIG=~/.kube/config-dev3 kubectl"
-#alias gamma1="KUBECONFIG=~/.kube/config-gamma1 kubectl"
-#
-#alias pub="KUBECONFIG=~/.kube/config-pub kubectl"
-#alias helmpub="helm --kubeconfig ~/.kube/config-pub"
 
 # Created by `pipx` on 2024-09-01 14:22:53
 export PATH="$PATH:/home/wilnil/.cargo/bin:/home/wilnil/.local/bin"

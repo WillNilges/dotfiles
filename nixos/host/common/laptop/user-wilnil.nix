@@ -9,18 +9,22 @@
     extraGroups = [ "networkmanager" "wheel" "dialout" ];
     packages = with pkgs; [
       ansible
-      #bambu-studio # TODO: Add maker user packages
+      ansible-lint
+      bambu-studio # TODO: Add maker user packages
       blender
       btop
-      unstable.pi-coding-agent
       discord
       direnv
+      chirp
+      #chromium # Fuck chromium and its domineering-ass defaults
       easyeffects
-      # element-desktop
+      element-desktop
       freecad
       gcc
-      gimp
       gh
+      gimp
+      go
+      gopls
       gnucash
       helix
       inkscape
@@ -38,14 +42,26 @@
       libreoffice
       mesa-demos
       mosh
+      nextcloud-client
+      nmap
       openbao
+      opencode
+      openssl
+      prusa-slicer
+      unstable.pi-coding-agent
       qpwgraph
+      remmina
       signal-desktop
       slack
+      snowemu
+      sshfs
+      terraform
+      thunderbird
       speedcrunch
       tiled
       trilium-desktop
       vlc
+      woodpecker-cli
       yt-dlp
       wireshark
     ];
