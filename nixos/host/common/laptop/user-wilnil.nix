@@ -56,6 +56,7 @@
       snowemu
       sshfs
       terraform
+      thunderbird
       speedcrunch
       tiled
       trilium-desktop
