@@ -20,6 +20,7 @@
       freecad
       gcc
       gimp
+      gh
       gnucash
       helix
       inkscape
@@ -32,11 +33,12 @@
       # kicad # TODO: Add maker user packages (kicad is fucking huge)
       krita
       kubectl
+      kubelogin-oidc
       kubernetes-helm
       libreoffice
       mesa-demos
       mosh
-      opencode
+      openbao
       qpwgraph
       signal-desktop
       slack
